@@ -1,0 +1,26 @@
+:root {
+  --retro-cream: #f4e9d0;
+  --retro-red: #d32f2f;
+  --retro-blue: #1976d2;
+  --retro-brown: #3e2723;
+  --retro-paper: #fffcf0;
+  --retro-border: #2d2d2d;
+  --font-main: 'Courier New', Courier, monospace;
+}
+
+body {
+  margin: 0;
+  background-color: var(--retro-cream);
+  color: var(--retro-brown);
+  font-family: var(--font-main);
+  background-image: radial-gradient(var(--retro-border) 0.5px, transparent 0.5px);
+  background-size: 20px 20px;
+}
+
+#root {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
